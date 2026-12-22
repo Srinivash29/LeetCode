@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/Srinivash29/LeetCode/tree/master/0013-roman-to-integer) |
 | [0050-powx-n](https://github.com/Srinivash29/LeetCode/tree/master/0050-powx-n) |
 | [0258-add-digits](https://github.com/Srinivash29/LeetCode/tree/master/0258-add-digits) |
+| [0509-fibonacci-number](https://github.com/Srinivash29/LeetCode/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Srinivash29/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Srinivash29/LeetCode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1486-xor-operation-in-an-array](https://github.com/Srinivash29/LeetCode/tree/master/1486-xor-operation-in-an-array) |
@@ -185,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/Srinivash29/LeetCode/tree/master/0050-powx-n) |
+| [0509-fibonacci-number](https://github.com/Srinivash29/LeetCode/tree/master/0509-fibonacci-number) |
 ## String Matching
 |  |
 | ------- |
@@ -221,4 +223,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Srinivash29/LeetCode/tree/master/0014-longest-common-prefix) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/Srinivash29/LeetCode/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/Srinivash29/LeetCode/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
