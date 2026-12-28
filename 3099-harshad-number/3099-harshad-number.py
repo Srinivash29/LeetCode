@@ -4,8 +4,6 @@ class Solution(object):
         :type x: int
         :rtype: int
         """
-        a = str(x)
-        sum = 0
-        for i in a:
-            sum += int(i)
-        return sum if x%sum == 0 else -1
+        a=[int(i) for i in str(x)]
+        return sum(a) if x%sum(a)==0 else -1
+
