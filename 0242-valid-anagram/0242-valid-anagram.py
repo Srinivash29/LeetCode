@@ -5,5 +5,5 @@ class Solution(object):
         :type t: str
         :rtype: bool
         """
-        return True if (len(s) == len(t)) & (sorted(s) == sorted(t)) else False
+        return sorted(s) == sorted(t)
         
