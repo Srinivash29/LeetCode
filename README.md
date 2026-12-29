@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/Srinivash29/LeetCode/tree/master/0013-roman-to-integer) |
 | [0050-powx-n](https://github.com/Srinivash29/LeetCode/tree/master/0050-powx-n) |
 | [0258-add-digits](https://github.com/Srinivash29/LeetCode/tree/master/0258-add-digits) |
+| [0342-power-of-four](https://github.com/Srinivash29/LeetCode/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/Srinivash29/LeetCode/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Srinivash29/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Srinivash29/LeetCode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
@@ -161,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/Srinivash29/LeetCode/tree/master/0136-single-number) |
+| [0342-power-of-four](https://github.com/Srinivash29/LeetCode/tree/master/0342-power-of-four) |
 | [1486-xor-operation-in-an-array](https://github.com/Srinivash29/LeetCode/tree/master/1486-xor-operation-in-an-array) |
 ## Polygons
 |  |
@@ -194,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/Srinivash29/LeetCode/tree/master/0050-powx-n) |
+| [0342-power-of-four](https://github.com/Srinivash29/LeetCode/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/Srinivash29/LeetCode/tree/master/0509-fibonacci-number) |
 ## String Matching
 |  |
